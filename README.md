@@ -129,7 +129,7 @@ cd app
 
 - [x] **Fase 1 – Base:** estrutura do repositório, pipeline inicial, detecção de secrets
 - [x] **Fase 1 – Base:** API simples (CRUD) + Dockerfile multi-stage
-- [ ] **Fase 2 – Qualidade de código:** lint, cobertura mínima, SonarCloud
+- [x] **Fase 2 – Qualidade de código:** lint, cobertura mínima, SonarCloud
 - [ ] **Fase 3 – Testes em camadas:** integração com Testcontainers, carga com k6
 - [ ] **Fase 4 – Segurança:** Semgrep, Trivy, SBOM
 - [ ] **Fase 5 – Deploy:** deploy automático, smoke test e rollback
